@@ -2,7 +2,16 @@
 [![DOI](https://zenodo.org/badge/1334002775.svg)](https://doi.org/10.5281/zenodo.21932530) 
 A curated, source-traceable database of pump aggregate configurations for autonomous photovoltaic water-supply systems.
 
-> **Release status:** Inventory-grade. This release is suitable for equipment inventory, classification, source tracing, and database-architecture studies. It is not yet a fully verified hydraulic dataset for all 300 configurations.
+## v1.1 bench-data update
+
+The 300-configuration frozen inventory is accompanied by two model-specific bench profiles used by the Windows v0.4 research application.
+
+| File | Contents |
+|---|---|
+| [Wassermann bench supplement](./DC_Pump_Bench_Supplement_v1.1.xlsx) | 3SQJ8/1.5 (IN), 110 V DC, with 10 reported points and 9 points on the monotonic calculation branch. The supplier confirmed a 1,550 W continuous DC input limit per controller and parallel operation of two identical pumps with separate controllers. |
+| [ZRI bench profile](./ZRI_Bench_Profile.json) | Z4PC9-45-96-750, with 10 bench points, a 1,300 W continuous DC input limit per controller, and a reference scenario. |
+
+The Wassermann workbook preserves the raw measurements, branch selection and source references. Values calculated for 22 m use interpolation. The bench profiles describe the documented equipment and operating conditions. The inventory coverage and QA counts below apply to the frozen workbook.
 
 ## Overview
 
@@ -10,9 +19,9 @@ The database was developed to organize technical information on pump aggregates 
 
 The database retains direct-DC pumps, controller-fed DC systems, integrated AC/DC products, and photovoltaic variable-frequency-drive systems as separate electrical architectures. Missing manufacturer values are left blank rather than estimated.
 
-The current frozen release contains 300 configurations collected primarily from official manufacturer catalogs, product pages, brochures, datasheets, project documents, and selection tools.
+The frozen inventory contains 300 configurations collected primarily from official manufacturer catalogs, product pages, brochures, datasheets, project documents, and selection tools.
 
-## Dataset summary
+## Frozen inventory summary
 
 | Item | Value |
 |---|---:|
@@ -75,7 +84,7 @@ The principal data file is:
 
 [`DC_Pump_Master_Dataset_300_FROZEN_QA_v1.xlsx`](./DC_Pump_Master_Dataset_300_FROZEN_QA_v1.xlsx)
 
-The workbook contains twelve worksheets:
+The workbook contains the following worksheets:
 
 | Worksheet | Purpose |
 |---|---|
@@ -103,7 +112,7 @@ Four linked worksheets form the core data structure:
 
 The database is distributed as a structured Excel workbook rather than as a standalone database-management system.
 
-## Quality-assurance status
+## Frozen inventory quality assurance
 
 Structural checks confirmed:
 
@@ -155,7 +164,8 @@ Users must check technical parameters against the cited original manufacturer ev
 ## Version and integrity
 
 - Workbook version: `QA-FROZEN-v1`
-- Repository release version: `v1.0.0-inventory`
+- Bench-data update: `v1.1`
+- Archived inventory release: `v1.0.0-inventory`
 - Population freeze date: `2026-08-13`
 - Post-freeze dashboard correction: `2026-08-14`
 - Population status: `FROZEN`
@@ -165,13 +175,11 @@ SHA-256 checksum for the released workbook:
 
 `127ac72091b16ee24305595b46a95f9f2e9c061d9ca7d265ef79aadcdb8889d5`
 
-The checksum is also provided in [`SHA256SUMS.txt`](./SHA256SUMS.txt).
+[`SHA256SUMS.txt`](./SHA256SUMS.txt) lists the checksums for all three data files.
 
 ## Citation
 
-Citation metadata are provided in [`CITATION.cff`](./CITATION.cff). GitHub users may select **Cite this repository** to obtain APA or BibTeX metadata.
-
-## Citation
+[`CITATION.cff`](./CITATION.cff) describes the archived inventory. When citing the bench-data update, record the repository commit and the specific file used.
 
 Eshkulov, M. O., Khamdamov, R. Kh., and Mustafakulov, A. (2026). *DC Pump Aggregates Database for Autonomous Photovoltaic Water-Supply Systems* (Version 1.0.0-inventory) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21932531
 

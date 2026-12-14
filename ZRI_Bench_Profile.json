@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "manufacturer": "Zhejiang Rambo Intelligent Technology Co., Ltd. (ZRI)",
+  "pump_model_on_test_report": "Z4PC9-45-96-750",
+  "pump_model_in_catalogue": "S4PC9-45-96-750",
+  "controller_family_on_label": "ADHY AC/DC-96V",
+  "controller_max_dc_input_power_w": 1300,
+  "controller_max_dc_input_current_a": 15,
+  "sources": {
+    "performance_test_report": "ZRI water pump performance test report, rows 1–10. Test date as printed: 21/12/25.",
+    "controller_rating": "ZRI ADHY AC/DC-96V controller label and manufacturer correspondence about maximum continuous DC input power.",
+    "parallel_operation": "ZRI correspondence confirms operation with separate controllers and a built-in check valve in each pump."
+  },
+  "single_pump_test_points": [
+    {
+      "report_row": 1,
+      "head_m": 5.4,
+      "flow_m3_per_h": 8.3,
+      "reported_input_power_w": 917,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.41,
+      "speed_rpm": 3500,
+      "reported_unit_efficiency_pct": 12.68
+    },
+    {
+      "report_row": 2,
+      "head_m": 10.05,
+      "flow_m3_per_h": 7.3,
+      "reported_input_power_w": 916,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.41,
+      "speed_rpm": 3521,
+      "reported_unit_efficiency_pct": 21.8
+    },
+    {
+      "report_row": 3,
+      "head_m": 15.54,
+      "flow_m3_per_h": 6.8,
+      "reported_input_power_w": 917,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.41,
+      "speed_rpm": 3520,
+      "reported_unit_efficiency_pct": 31.38
+    },
+    {
+      "report_row": 4,
+      "head_m": 20.03,
+      "flow_m3_per_h": 6.3,
+      "reported_input_power_w": 915,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.4,
+      "speed_rpm": 3510,
+      "reported_unit_efficiency_pct": 37.54
+    },
+    {
+      "report_row": 5,
+      "head_m": 25.32,
+      "flow_m3_per_h": 5.7,
+      "reported_input_power_w": 909,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.34,
+      "speed_rpm": 3520,
+      "reported_unit_efficiency_pct": 43.22
+    },
+    {
+      "report_row": 6,
+      "head_m": 30.31,
+      "flow_m3_per_h": 5.1,
+      "reported_input_power_w": 920,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.44,
+      "speed_rpm": 3551,
+      "reported_unit_efficiency_pct": 45.74
+    },
+    {
+      "report_row": 7,
+      "head_m": 34.81,
+      "flow_m3_per_h": 4.5,
+      "reported_input_power_w": 926,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.45,
+      "speed_rpm": 3587,
+      "reported_unit_efficiency_pct": 46.05
+    },
+    {
+      "report_row": 8,
+      "head_m": 40.31,
+      "flow_m3_per_h": 3.7,
+      "reported_input_power_w": 902,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.35,
+      "speed_rpm": 3670,
+      "reported_unit_efficiency_pct": 45.01
+    },
+    {
+      "report_row": 9,
+      "head_m": 45.34,
+      "flow_m3_per_h": 3.1,
+      "reported_input_power_w": 917,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 8.41,
+      "speed_rpm": 3770,
+      "reported_unit_efficiency_pct": 41.73
+    },
+    {
+      "report_row": 10,
+      "head_m": 58.24,
+      "flow_m3_per_h": 0.0,
+      "reported_input_power_w": 813,
+      "reported_voltage_v": 109.1,
+      "reported_current_ia_a": 7.45,
+      "speed_rpm": 4000,
+      "reported_unit_efficiency_pct": 0.0
+    }
+  ],
+  "common_scenario_input": {
+    "test_report_row": 5,
+    "fixed_head_m": 25.32,
+    "assumed_required_flow_m3_per_h": 10,
+    "max_candidate_identical_units": 3,
+    "assumed_output_per_active_unit_m3_per_h": 5.7,
+    "assumed_operating_dc_input_w_per_active_unit": 909,
+    "conservative_dc_budget_w_per_active_unit": 1300
+  },
+  "cases": [
+    {
+      "id": "ordinary_operation",
+      "assumed_available_dc_power_w": 2600,
+      "require_n_minus_one": false,
+      "epsilon_w": 0,
+      "expected_result": {
+        "status": "optimal",
+        "installed_count": 2,
+        "active_count": 2,
+        "standby_count": 0,
+        "flow_m3_per_h": 11.4,
+        "operating_dc_power_w": 1818,
+        "conservative_dc_budget_w": 2600
+      }
+    },
+    {
+      "id": "single_pump_failure",
+      "assumed_available_dc_power_w": 2600,
+      "require_n_minus_one": true,
+      "epsilon_w": 0,
+      "expected_result": {
+        "status": "optimal",
+        "installed_count": 3,
+        "active_count": 2,
+        "standby_count": 1,
+        "flow_m3_per_h": 11.4,
+        "operating_dc_power_w": 1818,
+        "conservative_dc_budget_w": 2600
+      }
+    },
+    {
+      "id": "insufficient_conservative_budget",
+      "assumed_available_dc_power_w": 2500,
+      "require_n_minus_one": true,
+      "epsilon_w": 0,
+      "expected_result": {
+        "status": "infeasible"
+      }
+    }
+  ],
+  "verified_by": [
+    "conventional identical-pump selection",
+    "independent exhaustive enumeration",
+    "two-stage binary optimization"
+  ],
+  "interpretation": [
+    "The test report describes an individual pump. Group outputs are model estimates at the fixed bench head.",
+    "The power budget is compared at the combined controller DC inputs. It is an experimental input, not a field PV measurement.",
+    "Failure of a pump permits redispatch of the remaining installed units. Standby draw and start-up transients are outside this test.",
+    "The rating is used as a conservative maximum per active unit. A scenario classified infeasible is infeasible under that modeled budget.",
+    "The catalogue and test-report model identifiers are related by manufacturer confirmation, with different operating conditions."
+  ]
+}
