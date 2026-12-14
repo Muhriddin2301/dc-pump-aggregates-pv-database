@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it using these metadata."
 type: dataset
 title: "DC Pump Aggregates Database for Autonomous Photovoltaic Water-Supply Systems"
-version: "1.0.0-inventory"
-doi: "10.5281/zenodo.21932531"
+version: "v1.1"
+doi: "10.5281/zenodo.25183563"
 license: CC-BY-4.0
-date-released: "2026-08-14"
+date-released: "2026-12-14"
 
 authors:
   - family-names: "Eshkulov"
@@ -24,12 +24,11 @@ authors:
     affiliation: "Jizzakh Polytechnic Institute"
 
 abstract: >-
-  A curated and source-traceable database of 300 pump aggregate
-  configurations for autonomous photovoltaic water-supply systems.
-  The inventory-grade release contains normalized pump, electrical-drive,
-  hydraulic-curve, source-provenance, and quality-assurance information.
-  Hydraulic verification remains incomplete and is explicitly documented
-  through verification-status fields.
+  A source-traceable inventory of 300 pump aggregate configurations
+  for autonomous photovoltaic water-supply systems, with two model-specific
+  bench profiles for Wassermann and ZRI. The release provides measured
+  bench points, source references, and quality-assurance information.
+  Hydraulic verification of the broader inventory remains incomplete.
 
 keywords:
   - photovoltaic water pumping

@@ -179,12 +179,15 @@ SHA-256 checksum for the released workbook:
 
 ## Citation
 
-[`CITATION.cff`](./CITATION.cff) describes the archived inventory. When citing the bench-data update, record the repository commit and the specific file used.
+Eshkulov, M., Khamdamov, R. K., & Mustafakulov, A. (2026).
+*DC Pump Aggregates Database for Autonomous Photovoltaic Water-Supply Systems*
+(Version v1.1) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25183563
 
-Eshkulov, M. O., Khamdamov, R. Kh., and Mustafakulov, A. (2026). *DC Pump Aggregates Database for Autonomous Photovoltaic Water-Supply Systems* (Version 1.0.0-inventory) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21932531
-
-- Specific version DOI: https://doi.org/10.5281/zenodo.21932531
+- v1.1 with Wassermann and ZRI bench profiles: https://doi.org/10.5281/zenodo.25183563
+- Archived v1.0.0-inventory: https://doi.org/10.5281/zenodo.21932531
 - Concept DOI for all versions: https://doi.org/10.5281/zenodo.21932530
+
+Machine-readable citation metadata are available in [`CITATION.cff`](./CITATION.cff).
 
 ## License
 
