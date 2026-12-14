@@ -2,6 +2,15 @@
 [![DOI](https://zenodo.org/badge/1334002775.svg)](https://doi.org/10.5281/zenodo.21932530) 
 A curated, source-traceable database of pump aggregate configurations for autonomous photovoltaic water-supply systems.
 
+## Database registration
+
+The Ministry of Justice of the Republic of Uzbekistan registered the database in the State Register of Databases on **1 December 2026**, under certificate **BGU 3604**.
+
+- **Registered title (Uzbek):** Avtonom fotoelektrik suv ta’minoti tizimlari uchun nasos agregatlari ma’lumotlar bazasi
+- **Rights holder:** Muhriddin Urozboy o‘g‘li Eshqulov
+- **Authors named in the certificate:** Rustam Xamdamovich Xamdamov and Muhriddin Urozboy o‘g‘li Eshqulov
+- **Certificate:** [Official database registration certificate (PDF)](./docs/certificates/BGU-3604.pdf)
+
 ## v1.1 bench-data update
 
 The 300-configuration frozen inventory is accompanied by two model-specific bench profiles used by the Windows v0.4 research application.
